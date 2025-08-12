@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ERP - Courses Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* Header */
+        .header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 20%;
+            background-color: #e0e0e0;
+            float: left;
+            height: calc(100vh - 100px); /* full height minus header and footer */
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Main content */
+        .main {
+            width: 80%;
+            float: left;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Course box */
+        .course {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 5px solid #007acc;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Footer */
+        .footer {
+            clear: both;
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Links in sidebar */
+        .sidebar a {
+            display: block;
+            padding: 10px;
+            color: #003366;
+            text-decoration: none;
+            margin-bottom: 5px;
+            background-color: #fff;
+            border-left: 3px solid transparent;
+        }
+
+        .sidebar a:hover {
+            background-color: #d9edf7;
+            border-left: 3px solid #007acc;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <h1>Student ERP - Courses</h1>
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h3>Navigation</h3>
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Courses</a>
+    <a href="#">Attendance</a>
+    <a href="#">Grades</a>
+    <a href="#">Logout</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+    <div class="course">
+        <h2>AI-ML</h2>
+        <p>Credits: 4 | Instructor: ragvendra</p>
+        <p>Status: Ongoing</p>
+    </div>
+
+    <div class="course">
+        <h2>Operating Systems</h2>
+        <p>Credits: 3 | Instructor: mr.muniraju</p>
+        <p>Status: Ongoing</p>
+    </div>
+
+    <div class="course">
+        <h2>FEDF</h2>
+        <p>Credits: 4 | Instructor: sirisha.p</p>
+        <p>Status: Completed</p>
+    </div>
+
+    <div class="course">
+        <h2>probality and statics - III</h2>
+        <p>Credits: 3 | Instructor: tulasi</p>
+        <p>Status: Ongoing</p>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <p>&copy; 2025 Student ERP System | All rights reserved</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spacing and Padding Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            background-color: white;
+            width: 80%;
+            margin: 40px auto; /* Spacing from top and sides */
+            padding: 20px;      /* Padding inside the box */
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .box {
+            background-color: #d0e6f7;
+            margin: 20px 0;     /* Space between boxes */
+            padding: 15px;      /* Space inside the box */
+            border: 2px solid #007acc;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Spacing and Padding in HTML</h1>
+
+    <div class="box">
+        <h2>Box 1</h2>
+        <p>This box has margin (space outside) and padding (space inside). The background is light blue with a border.</p>
+    </div>
+
+    <div class="box">
+        <h2>Box 2</h2>
+        <p>Notice how there's space between this and the box above? That's <strong>margin</strong>. The space between text and border is <strong>padding</strong>.</p>
+    </div>
+
+    <div class="box">
+        <h2>Box 3</h2>
+        <p>You can adjust margin and padding in CSS for any element: paragraphs, headers, buttons, and more!</p>
+    </div>
+</div>
+
+</body>
+</html>
